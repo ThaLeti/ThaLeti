@@ -1,6 +1,6 @@
 ### Olá!! Eu sou a Thais Diniz 👋
 
-- 🔭 Trabalho com Análise de Dados
+- 🔭 Trabalho com Engenharia de Dados
 - 🎓 Formada em Gestão da Tecnologia da Informação
 - 😄 Pronomes: ela/dela
 
